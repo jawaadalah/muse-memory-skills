@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="muse-memory-skills logo">
+  <path d="M120 14 L206 44 V118 C206 172 168 208 120 226 C72 208 34 172 34 118 V44 Z" fill="#1E3A8A"/>
+  <path d="M120 30 L190 54 V118 C190 162 160 192 120 208 C80 192 50 162 50 118 V54 Z" fill="#2563EB"/>
+  <circle cx="120" cy="84" r="17" fill="#DBEAFE"/>
+  <circle cx="76" cy="128" r="13" fill="#93C5FD"/>
+  <circle cx="164" cy="128" r="13" fill="#93C5FD"/>
+  <circle cx="120" cy="164" r="11" fill="#60A5FA"/>
+  <path d="M120 98 L84 117 M120 98 L156 117 M88 134 L111 155 M152 134 L129 155" stroke="#EFF6FF" stroke-width="7" stroke-linecap="round" fill="none"/>
+  <circle cx="120" cy="84" r="7" fill="#1D4ED8"/>
+  <circle cx="76" cy="128" r="5" fill="#1E40AF"/>
+  <circle cx="164" cy="128" r="5" fill="#1E40AF"/>
+</svg>
