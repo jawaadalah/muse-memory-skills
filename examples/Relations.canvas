@@ -1,0 +1,67 @@
+{
+  "nodes": [
+    {
+      "id": "a1b2c3d4e5f60718",
+      "type": "file",
+      "x": 0,
+      "y": 0,
+      "width": 320,
+      "height": 200,
+      "file": "Person Amina Rahman.md"
+    },
+    {
+      "id": "b2c3d4e5f6071829",
+      "type": "file",
+      "x": 460,
+      "y": 0,
+      "width": 320,
+      "height": 200,
+      "file": "Project Northstar Status.md"
+    },
+    {
+      "id": "c3d4e5f60718293a",
+      "type": "file",
+      "x": 0,
+      "y": 300,
+      "width": 320,
+      "height": 200,
+      "file": "Owner Language Preference.md"
+    },
+    {
+      "id": "d4e5f60718293a4b",
+      "type": "file",
+      "x": 460,
+      "y": 300,
+      "width": 320,
+      "height": 200,
+      "file": "Weekly Review Cadence.md"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e5f60718293a4b5c",
+      "fromNode": "a1b2c3d4e5f60718",
+      "fromSide": "right",
+      "toNode": "b2c3d4e5f6071829",
+      "toSide": "left",
+      "label": "leads"
+    },
+    {
+      "id": "f60718293a4b5c6d",
+      "fromNode": "b2c3d4e5f6071829",
+      "fromSide": "bottom",
+      "toNode": "d4e5f60718293a4b",
+      "toSide": "top",
+      "label": "reviewed in"
+    },
+    {
+      "id": "18293a4b5c6d7e8f",
+      "fromNode": "a1b2c3d4e5f60718",
+      "fromSide": "bottom",
+      "toNode": "c3d4e5f60718293a",
+      "toSide": "top",
+      "color": "1",
+      "label": "unverified: possibly sets the language preference"
+    }
+  ]
+}
